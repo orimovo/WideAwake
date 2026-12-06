@@ -28,7 +28,7 @@ If you lock the PC yourself (Win+L), WideAwake can't draw over the lock screen. 
 
 ## Install
 
-Download `WideAwakeSetup.exe` from the [latest release](https://github.com/kylepantall/WideAwake/releases/latest) and run it. It installs for the current user only, so it doesn't need admin rights. It installs to `%LOCALAPPDATA%\Programs\WideAwake`, adds a Start menu shortcut, and can optionally start with Windows and add a desktop shortcut.
+Download `WideAwakeSetup.exe` from the [latest release](https://github.com/orimovo/WideAwake/releases/latest) and run it. It installs for the current user only, so it doesn't need admin rights. It installs to `%LOCALAPPDATA%\Programs\WideAwake`, adds a Start menu shortcut, and can optionally start with Windows and add a desktop shortcut.
 
 To uninstall, go to **Settings → Apps → Installed apps → WideAwake**, or run `Uninstall.cmd`.
 

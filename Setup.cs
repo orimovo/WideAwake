@@ -194,7 +194,7 @@ class Wizard : Form
             k.SetValue("InstallLocation", Dir);
             k.SetValue("UninstallString", "\"" + Exe + "\" /uninstall");
             k.SetValue("QuietUninstallString", "\"" + Exe + "\" /uninstall /quiet");
-            k.SetValue("URLInfoAbout", "https://github.com/kylepantall/WideAwake");
+            k.SetValue("URLInfoAbout", "https://github.com/orimovo/WideAwake");
             k.SetValue("EstimatedSize", (int)Math.Max(1, new FileInfo(Exe).Length / 1024), RegistryValueKind.DWord);
             k.SetValue("NoModify", 1, RegistryValueKind.DWord);
             k.SetValue("NoRepair", 1, RegistryValueKind.DWord);
