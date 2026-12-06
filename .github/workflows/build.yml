@@ -102,3 +102,16 @@ jobs:
           $setupVersion = (Select-String -Path Setup.cs -Pattern 'Version = "([^"]+)"').Matches[0].Groups[1].Value
           if ($setupVersion -ne $version) { throw "Tag $env:GITHUB_REF_NAME does not match Version = `"$setupVersion`" in Setup.cs" }
           gh release create $env:GITHUB_REF_NAME WideAwakeSetup.exe --title "WideAwake $version" --generate-notes
+
+  # One verdict for the whole run: every job passed or was skipped, and on a
+  # pull request none ran past the repo's test-time-limit property (minutes).
+  ci-ok:
+    if: always()
+    needs: [build]
+    permissions:
+      actions: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: orimovo/mergify-config/ci-ok@v1
+        with:
+          needs: ${{ toJSON(needs) }}
