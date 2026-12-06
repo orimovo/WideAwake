@@ -22,7 +22,7 @@ AppsAndFeaturesEntries:
     ProductCode: WideAwake
 Installers:
   - Architecture: neutral
-    InstallerUrl: https://github.com/kylepantall/WideAwake/releases/download/v1.8/WideAwakeSetup.exe
+    InstallerUrl: https://github.com/orimovo/WideAwake/releases/download/v1.8/WideAwakeSetup.exe
     InstallerSha256: 96CA041A3728D37663AC483253A9D8BC381437807EE8ACA59AE185B192B870E4
 ManifestType: installer
 ManifestVersion: 1.6.0
